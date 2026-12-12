@@ -37,6 +37,7 @@ Comecei na programação pelo **Programa Trilhas**, onde aprendi a construir pá
 | Projeto | Descrição | Links |
 |---|---|---|
 | **Formulário de inscrição com validação** | Desafio 2 do Trilhas: formulário responsivo com validação em JavaScript, conferência de CPF e máscaras de CPF e telefone. | [Ver online](https://yury2502.github.io/Desafio-2-Formul-rio-com-Valida-o/) · [Código](https://github.com/yury2502/Desafio-2-Formul-rio-com-Valida-o) |
+| **Site do Grupo Hub** | Site institucional do Grupo Hub (Hub Exclusive, Hub Viagens e Hub Educação), responsivo e publicado com domínio próprio. | [Ver online](https://grupohubviagens.com.br/) · [Código](https://github.com/victorgabrielserra2008-boop/site-grupo-hub) |
 | **Portfólio pessoal** | Meu site com projetos, habilidades e certificados, publicado no GitHub Pages. | [Ver online](https://victorgabrielserra2008-boop.github.io/Meu-Portif-lio-gbl/) · [Código](https://github.com/victorgabrielserra2008-boop/Meu-Portif-lio-gbl) |
 | **Lista de compras com Git** | Exercício de versionamento com commits, edições e envio para o GitHub. | [Código](https://github.com/victorgabrielserra2008-boop/lista-de-compras) |
 
